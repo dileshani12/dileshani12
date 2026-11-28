@@ -1,21 +1,64 @@
-<h1 align="center">Hi 👋, I'm dileshani</h1>
-<h3 align="center">A passionate frontend developer from Sri lanka</h3>
+# Hi, I'm Dileshani Manamendra 👋
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=dileshani12&label=Profile%20views&color=0e75b6&style=flat" alt="dileshani12" /> </p>
+### IT Undergraduate | Software Development | UI/UX Design | QA Testing
 
-- 🔭 I’m currently working on **Test**
+I'm a fourth-year Information Technology undergraduate at SLIIT, interested in software development, web technologies, UI/UX design, and software quality assurance.
 
-- 🌱 I’m currently learning **React, Node.js, Data Science, and Cloud Technologies**
+I enjoy developing practical applications, learning new technologies, and working on projects that solve real-world problems.
 
-- 📫 How to reach me **dileshanimanamendra336@gmail.com**
+## 💻 Technical Skills
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/dileshani manamendra" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="dileshani manamendra" height="30" width="40" /></a>
-<a href="https://fb.com/dileshani" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="dileshani" height="30" width="40" /></a>
-<a href="https://instagram.com/dile_shani" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="dile_shani" height="30" width="40" /></a>
-</p>
+**Programming Languages**
+- Java
+- Python
+- JavaScript
+- C++
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+**Web Development**
+- React.js
+- Node.js
+- Express.js
+- HTML
+- CSS
 
+**Databases**
+- MySQL
+- MongoDB
+
+**Tools & Technologies**
+- Git & GitHub
+- Figma
+- Postman
+- Playwright
+- Visual Studio Code
+
+**Areas of Interest**
+- Full-Stack Web Development
+- UI/UX Design
+- Software Testing & QA
+- Cloud Computing
+
+## 🚀 Projects
+
+### CampusConnect – University Group Project
+A full-stack campus platform that provides student services, job opportunities, marketplace features, accommodation services, and study management tools.
+
+**My Contribution:** Developed the Campus Marketplace component, including item management, searching, and small business store functionality.
+
+**Technologies:** React.js, Node.js, Express.js, MongoDB
+
+[View Project](https://github.com/dileshani12/CampusConnect)
+
+## 🎓 Education
+
+**BSc (Hons) in Information Technology**  
+Sri Lanka Institute of Information Technology (SLIIT)
+
+## 📫 Connect With Me
+
+- LinkedIn: [Dileshani Manamendra](https://linkedin.com/in/dileshani-manamendra)
+- GitHub: [@dileshani12](https://github.com/dileshani12)
+
+---
+
+*Always learning, building, and improving my skills.*
