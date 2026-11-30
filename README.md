@@ -10,14 +10,17 @@ I enjoy developing practical applications, learning new technologies, and workin
 
 **Programming Languages**
 - Java
+- Kotlin
 - Python
 - JavaScript
 - C++
 
-**Web Development**
+**Web & Mobile Development**
 - React.js
 - Node.js
 - Express.js
+- Spring Boot
+- Android (Kotlin)
 - HTML
 - CSS
 
@@ -34,6 +37,7 @@ I enjoy developing practical applications, learning new technologies, and workin
 
 **Areas of Interest**
 - Full-Stack Web Development
+- Mobile App Development
 - UI/UX Design
 - Software Testing & QA
 - Cloud Computing
@@ -48,6 +52,24 @@ A full-stack campus platform that provides student services, job opportunities, 
 **Technologies:** React.js, Node.js, Express.js, MongoDB
 
 [View Project](https://github.com/dileshani12/CampusConnect)
+
+### Imili Pocket Budget Tracker App – Individual Mobile Project
+An Android personal finance, expense tracking, and budget management application designed to help users monitor daily expenses and manage budgets effectively.
+
+**My Contribution:** Built the Android application structure, expense/budget tracking features, and user interface.
+
+**Technologies:** Kotlin, Android
+
+[View Project](https://github.com/dileshani12/Imili-Pocket-Budget-Tracker-App)
+
+### Smart Campus – Facilities & Asset Catalogue (IT3030 PAF Group Project)
+A full-stack campus management system developed as part of the IT3030 Programming Applications and Frameworks group project.
+
+**My Contribution:** Implemented the Facilities & Asset Catalogue Management module across backend and frontend, including CRUD operations, availability windows, status handling (`ACTIVE` / `OUT_OF_SERVICE`), and search/filtering.
+
+**Technologies:** Java, Spring Boot, React, REST APIs, Postman
+
+[View Project](https://github.com/dileshani12/Smart-Campus-Facilities-Catalogue)
 
 ## 🎓 Education
 
